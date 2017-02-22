@@ -31,3 +31,5 @@ Chrome でしか動作しません。
 
 [ニコニコ動画](http://www.nicovideo.jp)
 
+![](http://ads.nicovideo.jp/assets/images/3f/3f6755ff22f16e847ff6b9a0b6621d21.jpeg)
+
